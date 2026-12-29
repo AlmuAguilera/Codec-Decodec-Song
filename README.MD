@@ -19,3 +19,7 @@
 After that, run in CMD `python main.py`
 
 
+
+extra step, for create the build: 
+`pyinstaller --noconfirm --onefile --windowed --name AudioDecoder2.exe --collect-all PySide6.QtMultimedia --add-data "conf;conf" --add-data "videos_secret;videos_secret" --add-data "images;images" --add-data "audio;audio" --add-data "videos;videos" --add-data "conf;conf" main.py`
+
