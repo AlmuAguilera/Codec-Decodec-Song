@@ -1,0 +1,9 @@
+numpy
+scipy
+matplotlib
+pandas
+pydub
+pyside6
+pyinstaller
+soundfile
+librosa
