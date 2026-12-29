@@ -1,25 +1,28 @@
-# Steps for use the app in Mac or Linux
+## APP FOR DECODING THE ENCODED SONGS
 
-1) Install Python version 3.10.12 (the same version I have installed for this project).
+# Why? 
+This application is used for encoding and decoding messages by means of frequency changes within a song. It all began when my friend Sara asked me if it was possible to send an encoded message; the answer is simple: yes—secure communications involve sending encrypted messages, and the recipient possesses the decoder required to read them.
 
-2) Open PowerShell within the directory where your `codec_app` folder is located.
+Specifically, this app is designed to host a story that Sara was writing last year as part of an AU (alternate universe) on X (Twitter), which I have linked here. https://x.com/armoniasmafin?s=20 
 
-3) Now, in the terminal (PowerShell), enter the following:
-    sudo apt install python3-venv
-    python3 -m venv [environment_name]
+I’m here to explain how to run the application we’ve created:
 
-    If you are using a Linux-based shell, run: source [environment_name]/bin/activate
+    Inside this root folder, hold down the Shift key and right-click to open a context menu containing various options.
 
-    If you are using a Windows-based shell, run: [environment_name]/Scripts/activate
+    One of these options—located below the Git option—is to open a PowerShell window; please select that.
 
-    Once the environment is activated, run the following command:
+    Once the PowerShell window opens (I’ll refer to it as "CMD" from here on for brevity), enter the following command:
+        .AudioDecoder.exe
 
-    pip install -r conf/requirements.txt
-    
-After that, run in CMD `python main.py`
+    Depending on your computer, it may take a little more or less time to load.
 
+    The app will then appear on your screen, ready for you to use.
 
+# Note: This application is fully functional only on Windows. For Mac or Linux, please refer to the appropriate branch in this repository. 
 
-extra step, for create the build: 
-`pyinstaller --noconfirm --onefile --windowed --name AudioDecoder2.exe --collect-all PySide6.QtMultimedia --add-data "conf;conf" --add-data "videos_secret;videos_secret" --add-data "images;images" --add-data "audio;audio" --add-data "videos;videos" --add-data "conf;conf" main.py`
-
+A few more things to keep in mind:
+    * Inside the 'imagenes' (images) folder, you’ll find comparisons between the original song frequencies and the versions where a specific frequency range has been altered to encode the message
+    * In the code search bar, there’s an inside joke where entering a specific code takes you to a video; here are a few of those codes:
+        - konami
+        - pedro
+        - howwedoit 
